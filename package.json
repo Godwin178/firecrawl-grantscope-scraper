@@ -1,0 +1,1 @@
+{"name":"firecrawl-grantscope-scraper","version":"1.0.0","type":"module","description":"Use Firecrawl to turn grant program pages into clean, structured GrantScope records.","scripts":{"start":"node src/scrape.mjs","test":"node --test"},"engines":{"node":">=18"}}
